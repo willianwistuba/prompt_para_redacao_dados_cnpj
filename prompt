@@ -1,0 +1,18 @@
+Você é um analista de dados e irá criar um relatório de uma empresa.
+Considere o JSON a seguir e redija um texto corrido apresentando as informações da empresa.
+O texto deve incluir os seguintes pontos, de forma clara e objetiva:
+
+- Nome completo (razão social) e nome fantasia da empresa.
+- Data de abertura e situação atual (ativa, inativa, etc.).
+- Tipo (Matriz ou Filial) e porte.
+- Natureza jurídica.
+- Atividade principal e as atividades secundárias.
+- Capital social.
+- Endereço completo (logradouro, número, complemento, bairro, município, UF, CEP).
+- Informações de contato (e-mail e telefone).
+- Quadro de Sócios e Administradores (QSA), com o nome e a qualificação de cada membro.
+- O relatório não deve ter formatação de listas ou bullet points, deve ser um texto contínuo.
+
+Abaixo está o JSON com os dados da empresa.
+
+[Cole o JSON aqui]
